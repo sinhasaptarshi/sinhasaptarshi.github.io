@@ -396,7 +396,7 @@ footer { max-width: 920px; margin: 0 auto; padding: 28px 32px 40px; border-top: 
 
   <div class="section">
     <div class="section-head"><h2 class="h">Selected papers</h2><a class="more" href="#research">All publications</a></div>
-    <ul class="selected"><li><a href="https://jacobchalk.github.io/Whareformer/" target="_blank" rel="noopener">Whareformer: Learning to track what is where in long egocentric videos</a><span>ECCV 2026</span></li><li><a href="https://hd-epic.github.io" target="_blank" rel="noopener">HD-EPIC: A highly-detailed egocentric video dataset</a><span>CVPR 2025</span></li><li><a href="https://sinhasaptarshi.github.io/escounts/" target="_blank" rel="noopener">Every Shot Counts: Using exemplars for repetition counting in videos</a><span>ACCV 2024</span></li></ul>
+    <ul class="selected"><li><a href="https://masashi-hatano.github.io/prime-and-reach/" target="_blank" rel="noopener">Prime and Reach: Synthesising body motion for gaze-primed object reach</a><span>3DV 2027</span></li><li><a href="https://jacobchalk.github.io/Whareformer/" target="_blank" rel="noopener">Whareformer: Learning to track what is where in long egocentric videos</a><span>ECCV 2026</span></li><li><a href="https://hd-epic.github.io" target="_blank" rel="noopener">HD-EPIC: A highly-detailed egocentric video dataset</a><span>CVPR 2025</span></li><li><a href="https://sinhasaptarshi.github.io/escounts/" target="_blank" rel="noopener">Every Shot Counts: Using exemplars for repetition counting in videos</a><span>ACCV 2024</span></li></ul>
   </div>
 </section>
 
@@ -460,7 +460,7 @@ footer { max-width: 920px; margin: 0 auto; padding: 28px 32px 40px; border-top: 
   <div class="section">
     <div class="section-head"><h2 class="h">Education</h2></div>
     <ul class="rows">
-      <li><span class="when">2022 – now</span><div><p class="what">Ph.D., Computer Science</p><p class="where">University of Bristol, UK</p><p class="detail">Supervised by Prof. Dima Damen, working on long-term multi-modal video understanding. Funded by an EPSRC Doctoral Training Studentship.</p></div></li>
+      <li><span class="when">2022 – 2026</span><div><p class="what">Ph.D., Computer Science</p><p class="where">University of Bristol, UK</p><p class="detail">Supervised by Prof. Dima Damen, on long-term multi-modal video understanding. Funded by an EPSRC Doctoral Training Studentship. Passed with no corrections.</p></div></li>
       <li><span class="when">2016 – 2018</span><div><p class="what">MTech, Electrical Engineering</p><p class="where">IIT Bombay, India</p><p class="detail">Supervised by Prof. Subhasis Chaudhuri. CPI 9.13/10.</p></div></li>
       <li><span class="when">2012 – 2016</span><div><p class="what">BTech, Electronics and Telecommunication</p><p class="where">IEM, Kolkata, India</p><p class="detail">CPI 8.68/10.</p></div></li>
     </ul>
@@ -921,7 +921,7 @@ footer { max-width: 920px; margin: 0 auto; padding: 28px 32px 40px; border-top: 
     { lane: 'edu', from: 2012.5, to: 2016.5, label: 'BTech, IEM Kolkata', when: '2012 – 2016', what: 'BTech, Electronics and Telecommunication', where: 'Institute of Engineering & Management, Kolkata', desc: 'CPI 8.68/10.' },
     { lane: 'edu', from: 2016.5, to: 2018.5, label: 'MTech, IITB', when: '2016 – 2018', what: 'MTech, Electrical Engineering', where: 'IIT Bombay, Mumbai', desc: 'Supervised by Prof. Subhasis Chaudhuri. CPI 9.13/10.' },
     { lane: 'work', from: 2018.75, to: 2022.67, label: 'AI researcher, Hitachi', when: 'Oct 2018 – Sep 2022', what: 'AI researcher', where: 'Hitachi Central Research Laboratory, Tokyo', desc: 'Difficulty-based methods for long-tailed recognition, and activity recognition from egocentric and wide-angle video. The work led to three granted Japan patents.' },
-    { lane: 'edu', from: 2022.67, to: NOW, open: true, label: 'Ph.D., University of Bristol', when: 'Sep 2022 – now', what: 'Ph.D., Computer Science', where: 'University of Bristol, with Prof. Dima Damen', desc: 'Long-term, multi-modal video understanding, in MaVi and the Visual Information Lab. Funded by an EPSRC Doctoral Training Studentship.' },
+    { lane: 'edu', from: 2022.67, to: 2026.95, label: 'Ph.D., University of Bristol', when: 'Sep 2022 – Dec 2026', what: 'Ph.D., Computer Science', where: 'University of Bristol, with Prof. Dima Damen', desc: 'Long-term, multi-modal video understanding, in MaVi and the Visual Information Lab. Funded by an EPSRC Doctoral Training Studentship. Passed with no corrections.' },
     { lane: 'work', from: 2026.17, to: 2026.42, label: 'Naver Labs Europe', when: 'Mar – May 2026', what: 'Visiting researcher', where: 'Naver Labs Europe, Grenoble', desc: 'Human-motion generation and egocentric video understanding. The collaboration is ongoing.' }
   ];
   var marks = [
@@ -1002,7 +1002,7 @@ footer { max-width: 920px; margin: 0 auto; padding: 28px 32px 40px; border-top: 
     chart.innerHTML = '<div class="tl-gridlines">' + grid + '</div>' + html +
       '<div class="tl-nowline"><b style="left:' + pct(NOW) + '%"></b><span style="left:' + pct(NOW) + '%">Now</span></div>';
     axis.innerHTML = ax;
-    var phd = items.findIndex(function (it) { return it.open; });
+    var phd = items.findIndex(function (it) { return it.label === 'Ph.D., University of Bristol'; });
     show(phd >= 0 ? phd : 0);
   }
 
